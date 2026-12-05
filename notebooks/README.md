@@ -1,0 +1,1 @@
+Use Jupyter to explore `data/raw/transactions.csv`. Suggested workflow: missingness and duplicates → class imbalance → amount/velocity distributions → category and channel fraud rates → time-based drift → feature engineering. Keep train/test split stratified and fit preprocessing only on training data.

@@ -1,0 +1,2 @@
+# Power BI
+Import `data/raw/transactions.csv` into Power BI Desktop. Suggested pages: Executive Overview (transaction count, fraud rate, volume), Merchant Exposure, Fraud Trend, Customer Risk. Use `timestamp` as date hierarchy and `label_fraud` as fraud flag. A native `.pbix` file must be authored and saved in Power BI Desktop; this repository supplies the reproducible source data and model-ready schema, not a fabricated PBIX.
