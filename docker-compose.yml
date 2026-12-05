@@ -1,0 +1,5 @@
+services:
+  titan-api:
+    build: .
+    ports: ["8000:8000"]
+    volumes: ["./data:/srv/titan/data"]
