@@ -1,0 +1,8 @@
+{
+  "file": "transactions.csv",
+  "rows": 120000,
+  "columns": 15,
+  "bytes": 11589087,
+  "synthetic": true,
+  "seed": 42
+}
